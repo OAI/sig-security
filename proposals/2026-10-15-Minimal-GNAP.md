@@ -53,7 +53,7 @@ Authorization Requests (also RAR, which was intentional).
 This example shows four possible configurations, the details of which
 are explained after the example:
 
-* Fully dynamic, where both the AS URI and the access reference string are
+* Fully dynamic, where both the as_uri and the access reference string are
   discovered via `WWW-Authenticate`.
 * Static AS, dynamic access reference string, where the `WWW-Authenticate`
   challenge needs to provide `access` but might omit `as_uri`.
