@@ -269,7 +269,7 @@ might require a note in the relative resolution sections.  However,
 as noted in the detailed design, there is already work that needs to
 be done to clarify this area for Security Scheme and OAuth Flow Objects.
 
-Alternatives coudl be based on the longer standard name returned in
+Alternatives could be based on the longer standard name returned in
 the response to an `OPTIONS` request, `grant_request_endpoint`.
 I considered `gnapGrantRequestEndpoint` (closest match),
 `gnapGrantRequestEndpointUrl` (match but follow our URL convention,
